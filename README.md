@@ -1,1 +1,1 @@
-# Aprendizado_1
+# EEL891 — Classificador de Aprovação de Crédito
