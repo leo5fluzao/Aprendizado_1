@@ -16,4 +16,4 @@ Construir um classificador binário para prever se um solicitante de crédito se
 data/        -> Dados CSV brutos e dicionário de dados
 src/         -> Scripts Python do pipeline (EDA, engenharia de atributos, treino)
 artifacts/   -> Figuras geradas, predições OOF, métricas e relatório final
-submissions/ -> Arquivos de submissão ao Kaggle (Stacking v3 e Ensemble v4)
+submissions/ -> Arquivos de submissão ao Kaggle
